@@ -1,0 +1,243 @@
+/* FindArtists Component Styles */
+.find-artists-section {
+  padding: var(--space-8) var(--space-4);
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.find-artists-header {
+  text-align: center;
+  margin-bottom: var(--space-8);
+}
+
+.find-artists-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-4);
+  letter-spacing: -0.02em;
+}
+
+.find-artists-header p {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.search-and-filters {
+  background: var(--background-white);
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  margin-bottom: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.search-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.search-form-inline {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.search-input-inline {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all var(--transition-fast);
+  background: var(--background-light);
+  color: var(--text-primary);
+}
+
+.search-input-inline:focus {
+  outline: none;
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+  background: var(--background-white);
+}
+
+.search-btn-inline {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary-purple);
+  color: var(--background-white);
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+}
+
+.search-btn-inline:hover {
+  background-color: var(--primary-purple-light);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.filter-toggle-btn-inline {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--background-white);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.filter-toggle-btn-inline:hover {
+  background-color: var(--background-light);
+  color: var(--text-primary);
+}
+
+.filter-toggle-btn-inline.active {
+  background-color: rgba(99, 102, 241, 0.1);
+  color: var(--primary-purple);
+  border-color: var(--primary-purple);
+}
+
+.filters-container-inline {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr auto;
+  gap: var(--space-4);
+  align-items: center;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-color);
+}
+
+.form-select-inline,
+.form-input-inline {
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--background-white);
+  font-size: 0.875rem;
+  font-family: inherit;
+  color: var(--text-primary);
+  transition: all var(--transition-fast);
+}
+
+.form-select-inline:focus,
+.form-input-inline:focus {
+  outline: none;
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.budget-inputs-inline {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+.clear-btn {
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+}
+
+.results {
+  margin-top: var(--space-4);
+}
+
+.results-meta {
+  margin-bottom: var(--space-4);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  text-align: center;
+  font-weight: 500;
+}
+
+.error-message {
+  color: #dc2626;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-4);
+  text-align: center;
+}
+
+.no-results {
+  text-align: center;
+  padding: var(--space-12);
+  color: var(--text-muted);
+}
+
+.no-results p {
+  margin: var(--space-2) 0;
+}
+
+.artists-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-6);
+}
+
+/* We should utilize global .card here if possible, but overriding specific artist-card styles if needed. */
+.artist-card {
+  transition: all var(--transition-smooth);
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .find-artists-section {
+    padding: var(--space-4) var(--space-2);
+  }
+
+  .find-artists-header h2 {
+    font-size: 2rem;
+  }
+
+  .search-and-filters {
+    padding: var(--space-4);
+  }
+
+  .search-form-inline {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-input-inline {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .search-btn-inline,
+  .filter-toggle-btn-inline {
+    width: 100%;
+  }
+
+  .filters-container-inline {
+    grid-template-columns: 1fr;
+  }
+
+  .budget-inputs-inline {
+    grid-template-columns: 1fr;
+  }
+
+  .artists-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .find-artists-header h2 {
+    font-size: 1.75rem;
+  }
+}
